@@ -1,0 +1,45 @@
+ body{
+        font-family: Arial, sans-serif;
+        margin:0;
+        background:#f4f4f4;
+    }
+
+    header{
+        background:#940909;
+        color:white;
+        text-align:center;
+        padding:30px;
+    }
+
+    .container{
+        width:80%;
+        margin:auto;
+        padding:20px;
+    }
+
+    .card{
+        background:white;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+        margin-top:20px;
+    }
+
+    img{
+        width:250px;
+        border-radius:10px;
+        display:block;
+        margin:auto;
+    }
+
+    h2{
+        color:#333;
+    }
+
+    footer{
+        background:#111;
+        color:white;
+        text-align:center;
+        padding:15px;
+        margin-top:20px;
+    }
